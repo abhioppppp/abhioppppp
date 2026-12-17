@@ -1,14 +1,14 @@
 # Hi, I'm Abhinav Anand 👋
 
-B.Tech CSE at NIT Trichy (2024–2028, CGPA 8.88) and BS in Data Science & Applications at IIT Madras. I build backend, full-stack and agentic AI applications.
+B.Tech CSE at NIT Trichy (2024–2028, CGPA 8.91) and BS in Data Science & Applications at IIT Madras. I build backend, full-stack and agentic AI applications.
 
 **Incoming @ Qualcomm**
 
 ## Experience
 
 **Winter Intern, Genworx.ai** (Dec 2026 – Jan 2027)
+- Built Megabot, a document-routing chat platform with agent selection and custom tools, now slated for integration into a client project.
 - Building agentic AI applications with LangChain, LangGraph, Google ADK, MCP and RAG pipelines.
-- Developing a document-routing chat platform with agent selection and custom tools.
 
 **Winter Intern, Sciera Inc.** (Dec 2025 – Jan 2026)
 - Migrated a timesheet platform serving 1,000+ daily users from PHP to Node.js, Express.js and MongoDB.
