@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="210" viewBox="0 0 880 210" role="img" aria-label="First note lands when the workflow runs">
+<style>
+.t{font:italic 21px Georgia,'Times New Roman',serif;fill:#F6EBDD}
+.c{font:15px system-ui,-apple-system,'Segoe UI',sans-serif;fill:#CDB8A6}
+.m{font:13px system-ui,-apple-system,'Segoe UI',sans-serif;fill:#B79F8C}
+.n{animation:in .35s ease-out both}
+@keyframes in{from{opacity:0;transform:translateY(-6px)}}
+@media(prefers-reduced-motion:reduce){.n{animation:none}}
+</style>
+<rect width="880" height="210" rx="14" fill="#1E0E0B"/>
+<text class="t" x="40" y="42">A year on GitHub, as a score</text>
+<text class="c" x="842" y="41" text-anchor="end">First note lands when the workflow runs</text>
+<path d="M40 84H842" stroke="#6B4636" stroke-width="1"/><path d="M40 96H842" stroke="#6B4636" stroke-width="1"/><path d="M40 108H842" stroke="#6B4636" stroke-width="1"/><path d="M40 120H842" stroke="#6B4636" stroke-width="1"/><path d="M40 132H842" stroke="#6B4636" stroke-width="1"/><path d="M835 84V132" stroke="#B79F8C" stroke-width="1.2"/><path d="M840.5 84V132" stroke="#B79F8C" stroke-width="3"/>
+
+</svg>
