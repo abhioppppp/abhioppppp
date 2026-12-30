@@ -18,34 +18,34 @@
 <table>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://github.com/abhioppppp/megabot"><img src="assets/megabot.webp" width="100%" alt="3D model of a document entering a router that lights the path to one of four agents" /></a>
+      <h3>Megabot</h3>
+      <p>Document chat platform that routes each upload to SQL or vector search, plans which of four agents should answer, and shows every decision in a live trace.</p>
+      <p><i>FastAPI, LangGraph, React, sqlite-vec</i></p>
+      <p><a href="https://github.com/abhioppppp/megabot"><b>View code</b></a> · Built at Genworx.ai</p>
+    </td>
+    <td width="50%" valign="top">
       <a href="https://github.com/abhioppppp/dbms-from-scratch"><img src="assets/dbms.webp" width="100%" alt="3D model of a B-tree: a root block, three child nodes and six leaf pages, with one lookup path lit" /></a>
       <h3>DBMS from Scratch</h3>
       <p>A database engine built from the disk up: B-tree storage, secondary indexes, transactions, concurrency control and a SQL-like query layer.</p>
       <p><i>Go</i></p>
       <p><a href="https://github.com/abhioppppp/dbms-from-scratch"><b>View code</b></a></p>
     </td>
-    <td width="50%" valign="top">
-      <img src="assets/megabot.webp" width="100%" alt="3D model of a document entering a router that lights the path to one of four agents" />
-      <h3>Megabot</h3>
-      <p>Document chat platform that routes each upload to SQL or vector search, plans which of four agents should answer, and shows every decision in a live trace.</p>
-      <p><i>FastAPI, LangGraph, React, sqlite-vec</i></p>
-      <p>Built at Genworx.ai</p>
-    </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/abhioppppp/smart-mcq-solver"><img src="assets/mcq.webp" width="100%" alt="3D model of five answer options, with the top three ranked by bar height" /></a>
-      <h3>Smart MCQ Solver</h3>
-      <p>Ranks the three most likely answers to a question. Compared TF-IDF, Word2Vec and BERT, reaching about 0.996 out-of-fold MAP@3.</p>
-      <p><i>Python, BERT</i></p>
-      <p><a href="https://github.com/abhioppppp/smart-mcq-solver"><b>View code</b></a></p>
-    </td>
     <td width="50%" valign="top">
       <a href="https://github.com/abhioppppp/marketplacee"><img src="assets/market.webp" width="100%" alt="3D model of a storefront with shelves, a shopping bag and a sales dashboard" /></a>
       <h3>Marketplace</h3>
       <p>Full-stack storefront with product search, cart, checkout, Google sign-in, a Gemini chatbot and a sales dashboard.</p>
       <p><i>Angular, Express, MySQL, Gemini</i></p>
       <p><a href="https://github.com/abhioppppp/marketplacee"><b>View code</b></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/abhioppppp/smart-mcq-solver"><img src="assets/mcq.webp" width="100%" alt="3D model of five answer options, with the top three ranked by bar height" /></a>
+      <h3>Smart MCQ Solver</h3>
+      <p>Ranks the three most likely answers to a question. Compared TF-IDF, Word2Vec and BERT, reaching about 0.996 out-of-fold MAP@3.</p>
+      <p><i>Python, BERT</i></p>
+      <p><a href="https://github.com/abhioppppp/smart-mcq-solver"><b>View code</b></a></p>
     </td>
   </tr>
   <tr>
